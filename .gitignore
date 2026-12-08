@@ -1,0 +1,16 @@
+logs/
+qmi/
+__pycache__/
+*.pyc
+*.so
+*.dll
+*.bin
+*.img
+*.mbn
+*.elf
+*.qcn
+*.zip
+*.log
+.venv/
+.env
+backups/
